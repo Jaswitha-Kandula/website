@@ -411,3 +411,35 @@ footer h2 {
         grid-template-columns: 1fr;
     }
 }
+/* ROOPREKHA Logo - Top Right */
+
+header {
+    position: relative;
+}
+
+.logo-link {
+    position: absolute;
+    top: 5px;
+    right: 20px;
+    z-index: 1000;
+}
+
+.site-logo {
+    width: 95px;
+    height: 85px;
+    object-fit: contain;
+    display: block;
+}
+
+/* Mobile screen */
+@media (max-width: 768px) {
+    .logo-link {
+        top: 5px;
+        right: 10px;
+    }
+
+    .site-logo {
+        width: 65px;
+        height: 65px;
+    }
+}
