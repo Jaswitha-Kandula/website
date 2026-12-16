@@ -424,22 +424,39 @@ header {
     z-index: 1000;
 }
 
+/* ROOPREKHA Logo - Top Left Corner */
+.navbar {
+    position: relative;
+    padding-left: 110px;
+}
+
+.logo-link {
+    position: absolute;
+    left: 15px;
+    top: 50%;
+    transform: translateY(-50%);
+    display: block;
+    z-index: 1000;
+}
+
 .site-logo {
-    width: 95px;
+    width: 85px;
     height: 85px;
     object-fit: contain;
     display: block;
 }
 
-/* Mobile screen */
 @media (max-width: 768px) {
+    .navbar {
+        padding-left: 75px;
+    }
+
     .logo-link {
-        top: 5px;
-        right: 10px;
+        left: 5px;
     }
 
     .site-logo {
-        width: 65px;
-        height: 65px;
+        width: 60px;
+        height: 60px;
     }
 }

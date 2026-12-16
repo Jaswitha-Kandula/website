@@ -1,4 +1,3 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -7,14 +6,40 @@
 
     <title>ROOPREKHA | Glow the insecurities</title>
 
-    <link rel="stylesheet" href="rooprekha.css">
+<!-- Google Fonts -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 
-    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+<!-- Font Awesome CDN -->
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+<!-- Animate.css CDN -->
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css">
+
+<!-- External CSS -->
+<link rel="stylesheet" href="css/style.css">
+
+<!-- Internal CSS demonstration -->
+<style>
+    .lab-banner {
+        background: #fff0df;
+        color: #5b102b;
+        padding: 12px;
+        text-align: center;
+        border-radius: 8px;
+        margin: 10px;
+    }
+</style>
+
 </head>
-
 <body>
-
-<!-- NAVBAR -->
+<p class="lab-banner">
+    Welcome to ROOPREKHA – Celebrating Indian Tradition!
+</p>
 <header>
     <nav class="navbar">
 
@@ -23,13 +48,14 @@
             <span>Glow the insecurities</span>
         </div>
 
-        <ul class="nav-links">
-            <li><a href="#home" data-en="Home" data-te="హోమ్">Home</a></li>
-            <li><a href="#about" data-en="About" data-te="మా గురించి">About</a></li>
-            <li><a href="#services" data-en="Collections" data-te="కలెక్షన్స్">Collections</a></li>
-            <li><a href="#gallery" data-en="Gallery" data-te="గ్యాలరీ">Gallery</a></li>
-            <li><a href="#contact" data-en="Contact" data-te="సంప్రదించండి">Contact</a></li>
-        </ul>
+<ul class="nav-links">
+    <li><a href="#home"><i class="fa-solid fa-house"></i> Home</a></li>
+    <li><a href="#about"><i class="fa-solid fa-heart"></i> About</a></li>
+    <li><a href="#services"><i class="fa-solid fa-layer-group"></i> Collections</a></li>
+    <li><a href="#gallery"><i class="fa-solid fa-images"></i> Gallery</a></li>
+    <li><a href="#contact"><i class="fa-solid fa-envelope"></i> Contact</a></li>
+</ul>
+
 
         <select id="language" onchange="changeLanguage()">
             <option value="en">English</option>
@@ -40,28 +66,20 @@
          alt="ROOPREKHA Logo"
          class="site-logo">
 </a>
-
     </nav>
 </header>
-
-<!-- HOME -->
 <section id="home" class="hero">
-
     <div class="hero-content">
-
         <p class="welcome">WELCOME TO THE WORLD OF TRADITION</p>
-
-        <h1>ROOPREKHA</h1>
-
+        <h1 style="text-shadow: 3px 3px 8px #d4af65;">
+    ROOPREKHA
+</h1>
         <h2>Glow the insecurities</h2>
-
         <p>
             Celebrate your beauty, culture and tradition.
             Discover the elegance of Indian fashion with us.
         </p>
-
         <a href="#services" class="btn">Explore Collections</a>
-
     </div>
 
 </section>
@@ -324,6 +342,6 @@
 </footer>
 
 <script src="script.js"></script>
-
+<script src="js/script.js" defer></script>
 </body>
 </html>
